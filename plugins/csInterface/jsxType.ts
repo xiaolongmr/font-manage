@@ -1,0 +1,1 @@
+export type JsxTypeof = typeof import('../../src/jsx/index')
